@@ -1,6 +1,6 @@
 # My Personal Productivity Skills
 
-A collection of custom Claude skills designed to support daily productivity, learning, and personal development. Each skill is purpose-built for specific workflows and habits.
+A collection of custom AI agent skills designed to support daily productivity, learning, and personal development. Each skill is purpose-built for specific workflows and habits.
 
 ## Skills Overview
 
@@ -97,11 +97,11 @@ my-personal-productivity-skills/
 
 ## How to Use
 
-### For Claude Code Users
-Install skills in Claude Code by placing the skill folder in `~/.claude/skills/` or use the skill-creator interface to import them.
+### For Agent Integration
+Install skills in your AI agent framework (Claude Code, custom agent, etc.) by placing the skill folder in `~/.claude/skills/` or using the appropriate import interface for your agent.
 
-### For Integration
-Each skill can be integrated into Claude workflows via the Skill tool by referencing its name:
+### For Workflow Integration
+Each skill can be integrated into agent workflows via the Skill tool by referencing its name:
 - `evening-reading`
 - `idea-explorer`
 - `plan-my-day`

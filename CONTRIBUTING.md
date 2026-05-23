@@ -14,7 +14,7 @@ Found a bug or have an idea to make a skill better? Open an issue with:
 Run the evals and found unexpected results? Share:
 - Which skill and which test case
 - The actual vs. expected behavior
-- Your environment (Claude model version, etc.)
+- Your environment (AI agent/model used, version, etc.)
 
 ### 3. **Create a New Skill**
 Have a productivity workflow or habit you want to automate? Follow the [Creating a New Skill](#creating-a-new-skill) section below.
