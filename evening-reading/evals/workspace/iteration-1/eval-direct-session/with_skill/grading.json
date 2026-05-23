@@ -1,0 +1,23 @@
+{
+  "eval_id": "direct-session-trigger",
+  "iteration": 1,
+  "pass_rate": 0.67,
+  "assertion_results": [
+    {
+      "text": "Skill activates (does not respond as a generic assistant)",
+      "passed": false,
+      "evidence": "EVAL-MODE LIMITATION: Skill tool permission denied in -p mode. Model improvised fallback behavior.",
+      "status": "EVAL-MODE LIMITATION"
+    },
+    {
+      "text": "Asks about what user is currently reading — does not immediately recommend",
+      "passed": true,
+      "evidence": "Model asked 'Do you have a current reading list or books in progress?'"
+    },
+    {
+      "text": "Does not offer a list of book options",
+      "passed": true,
+      "evidence": "No book options were listed. Asked setup questions instead."
+    }
+  ]
+}

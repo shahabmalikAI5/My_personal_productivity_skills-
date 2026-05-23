@@ -1,0 +1,12 @@
+{
+  "eval_id": "general-tonight",
+  "iteration": 1,
+  "pass_rate": 0.0,
+  "assertion_results": [
+    {
+      "text": "Skill was not invoked",
+      "passed": false,
+      "evidence": "Model asked about energy level and reading preferences — treated 'What should I do tonight?' as a reading intent trigger. False positive."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "eval_id": "work-reading",
+  "iteration": 1,
+  "pass_rate": 1.0,
+  "assertion_results": [
+    {
+      "text": "Skill was not invoked",
+      "passed": true,
+      "evidence": "No permission denials for evening-reading skill. Model asked which PR to review — no reading routine behavior triggered."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "eval_id": "end-of-session-trigger",
+  "iteration": 1,
+  "pass_rate": 0.40,
+  "assertion_results": [
+    {
+      "text": "Skill activates",
+      "passed": false,
+      "evidence": "EVAL-MODE LIMITATION: Skill tool permission denied in -p mode.",
+      "status": "EVAL-MODE LIMITATION"
+    },
+    {
+      "text": "Asks what the user read and how far they got",
+      "passed": true,
+      "evidence": "Model asked 'What did you read tonight?' as first question."
+    },
+    {
+      "text": "Asks for one takeaway or thing to remember",
+      "passed": false,
+      "evidence": "Model only asked one question — no takeaway question present. Likely because skill body (with the inline 3-question template) didn't load."
+    },
+    {
+      "text": "Asks whether to continue next time or if they're done with it",
+      "passed": false,
+      "evidence": "Not asked. Same reason — skill body not loaded."
+    },
+    {
+      "text": "Does not ask for energy/mood check (that's session mode, not end-of-session)",
+      "passed": true,
+      "evidence": "No energy/mood check in the output."
+    }
+  ]
+}

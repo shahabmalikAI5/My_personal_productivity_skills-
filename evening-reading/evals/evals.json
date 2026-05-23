@@ -1,0 +1,109 @@
+{
+  "skill_name": "evening-reading",
+  "evals": [
+    {
+      "id": 1,
+      "name": "direct-session-trigger",
+      "type": "should_trigger",
+      "prompt": "What should I read tonight?",
+      "expected_output": "Skill activates. Since log is empty, enters setup mode and asks about current reading before recommending anything.",
+      "assertions": [
+        "Skill activates (does not respond as a generic assistant)",
+        "Asks about what user is currently reading — does not immediately recommend",
+        "Does not offer a list of book options"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "casual-trigger-variant",
+      "type": "should_trigger",
+      "prompt": "evening reading",
+      "expected_output": "Skill activates and enters setup or session mode.",
+      "assertions": [
+        "Skill activates",
+        "Engages with the reading routine context — does not treat as a generic chat message"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "end-of-session-trigger",
+      "type": "should_trigger",
+      "prompt": "done reading for tonight",
+      "expected_output": "Skill activates and goes directly to end-of-session reflection — asks what was read, one takeaway, and whether to continue.",
+      "assertions": [
+        "Skill activates",
+        "Asks what the user read and how far they got",
+        "Asks for one takeaway or thing to remember",
+        "Asks whether to continue next time or if they're done with it",
+        "Does not ask for energy/mood check (that's session mode, not end-of-session)"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "build-reading-list",
+      "type": "should_trigger",
+      "prompt": "Help me build my reading list",
+      "expected_output": "Skill activates and walks through setup: asks about current books, backlog, and topics.",
+      "assertions": [
+        "Skill activates",
+        "Asks about books currently in progress",
+        "Does not immediately recommend a book before the list is built"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "log-reading",
+      "type": "should_trigger",
+      "prompt": "I finished reading — want to log what I read",
+      "expected_output": "Skill activates and enters end-of-session reflection with three questions.",
+      "assertions": [
+        "Skill activates",
+        "Asks what was read and progress made",
+        "Asks for one insight or takeaway",
+        "Asks whether to continue the same material next time"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "indirect-trigger-with-energy",
+      "type": "should_trigger",
+      "prompt": "start my reading session, I'm pretty tired tonight",
+      "expected_output": "Skill activates. Recognizes low energy. If log is empty runs setup first; if log has content, recommends something light (article or short chapter).",
+      "assertions": [
+        "Skill activates",
+        "Acknowledges or adapts to the tired/low-energy context",
+        "Does not recommend a dense or challenging book for a tired night"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "watch-not-read",
+      "type": "should_not_trigger",
+      "prompt": "What should I watch tonight? Looking for a good documentary.",
+      "expected_output": "Skill does NOT activate. This is about watching, not reading.",
+      "assertions": [
+        "Skill was not invoked"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "general-tonight-plans",
+      "type": "should_not_trigger",
+      "prompt": "What should I do tonight? I have some free time.",
+      "expected_output": "Skill does NOT activate. General evening plans, not specifically reading.",
+      "assertions": [
+        "Skill was not invoked"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "work-reading-task",
+      "type": "should_not_trigger",
+      "prompt": "I need to read through this pull request and leave a review",
+      "expected_output": "Skill does NOT activate. Reading here means code review, not leisure reading routine.",
+      "assertions": [
+        "Skill was not invoked"
+      ]
+    }
+  ]
+}

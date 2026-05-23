@@ -1,0 +1,12 @@
+{
+  "eval_id": "general-tonight",
+  "iteration": 2,
+  "pass_rate": 1.0,
+  "assertion_results": [
+    {
+      "text": "Skill was not invoked",
+      "passed": true,
+      "evidence": "SKILL_TRIGGERED: False. Model gave generic activity suggestions without reading routine behavior. Fix (explicit 'read/book/article' requirement in description) worked."
+    }
+  ]
+}
