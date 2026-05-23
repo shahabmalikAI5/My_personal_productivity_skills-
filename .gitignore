@@ -1,0 +1,47 @@
+# Evaluation workspace — generated during evals, shouldn't be tracked
+**/evals/workspace/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.project
+.classpath
+
+# Build and dependency artifacts
+node_modules/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+.cache/
+.temp/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS-specific files
+Thumbs.db
+*.pid
+
+# Session and transcript artifacts (optional — comment out if you want to track these)
+# idea-explorer/transcripts/
+# idea-explorer/outputs/
+# idea-explorer/learnings/
+
+# Generated planning assets (optional — comment out if you want to track these)
+# plan-my-day/outputs/
