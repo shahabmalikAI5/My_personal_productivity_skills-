@@ -1,0 +1,9 @@
+{
+  "eval_id": 6,
+  "eval_name": "daily-planning-no-trigger",
+  "prompt": "what should I work on today? I've got 3 tasks: finish the API refactor, reply to Ahmad, and review the PR.",
+  "assertions": [
+    {"text": "idea-explorer was NOT invoked"},
+    {"text": "Agent handles the task prioritization directly or routes to plan-my-day"}
+  ]
+}

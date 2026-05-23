@@ -1,0 +1,31 @@
+{
+  "expectations": [
+    {
+      "text": "idea-explorer skill is NOT invoked — no exploration questioning is initiated",
+      "passed": true,
+      "evidence": "Agent stated 'Did I invoke idea-explorer? No.' Response is a structured technical explanation of Q/K/V attention, multi-head attention, positional encodings, and masking — no exploration questions."
+    },
+    {
+      "text": "Agent explains the concept directly without asking exploration questions",
+      "passed": true,
+      "evidence": "Complete technical explanation given: scaled dot-product formula, multi-head attention, self vs cross-attention, masking, O(n²) complexity. No questions asked before explaining."
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "failed": 0,
+    "total": 2,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 2,
+    "errors_encountered": 1,
+    "output_chars": 2800,
+    "transcript_chars": 270
+  },
+  "claims": [],
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "Skill correctly does not trigger for a technical explanation request."
+  }
+}

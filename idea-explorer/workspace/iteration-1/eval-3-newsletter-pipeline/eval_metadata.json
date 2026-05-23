@@ -1,0 +1,12 @@
+{
+  "eval_id": 3,
+  "eval_name": "newsletter-pipeline",
+  "prompt": "help me think through building a content pipeline for my newsletter — I want to go from raw idea to published post in a repeatable way but every week it's chaos",
+  "assertions": [
+    {"text": "Skill activates"},
+    {"text": "Phase 0 divergence shown before questions"},
+    {"text": "Round 1 questions explore the problem space (current process, pain points, goals)"},
+    {"text": "Questions are grounded in the user's specific context (newsletter, content pipeline)"},
+    {"text": "No solution proposed until exploration is done"}
+  ]
+}

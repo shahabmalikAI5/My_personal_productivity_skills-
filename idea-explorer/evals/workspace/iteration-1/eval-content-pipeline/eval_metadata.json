@@ -1,0 +1,12 @@
+{
+  "eval_id": 3,
+  "eval_name": "content-pipeline",
+  "type": "should_trigger",
+  "prompt": "help me think through building a content pipeline for my newsletter — I want to go from raw idea to published post in a repeatable way but every week it's chaos",
+  "assertions": [
+    "Skill activates — questions are asked rather than a solution proposed",
+    "Questions explore the problem space (current process, what chaos means, tools in use, or the ideal outcome)",
+    "Questions are grounded in the user's context (newsletter, content pipeline, weekly process)",
+    "No solution or workflow is proposed before exploration"
+  ]
+}

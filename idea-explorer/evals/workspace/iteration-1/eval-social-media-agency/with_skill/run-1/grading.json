@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "Skill activates — structured exploration questioning is started",
+      "passed": true,
+      "evidence": "Response opens with 'Before we get into numbers, strategy, or structure, I want to understand the idea from a few different angles. Here's my first round of questions' — explicit exploration framing."
+    },
+    {
+      "text": "Questions span multiple dimensions (e.g. business model, target clients, personal motivation, or viability)",
+      "passed": true,
+      "evidence": "Q1: personal motivation (why this idea?), Q2: business model scope (what does 'helping' mean?), Q3: target clients (who are the first 3?), Q4: constraints and runway. Four genuinely different dimensions."
+    },
+    {
+      "text": "AskUserQuestion format is used rather than a bullet-point plan or direct advice",
+      "passed": true,
+      "evidence": "All four questions use structured multiple-choice format with labeled options (A–E). No advice, pricing info, or business recommendations given."
+    },
+    {
+      "text": "A free-text option is included in the questions",
+      "passed": true,
+      "evidence": "Every question ends with 'E) I'll type my specific answer'."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 2,
+    "errors_encountered": 1,
+    "output_chars": 1560,
+    "transcript_chars": 340
+  },
+  "claims": [],
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "All assertions pass. Strong multi-dimensional exploration launch. Skill correctly activates on 'Let's explore.'"
+  }
+}

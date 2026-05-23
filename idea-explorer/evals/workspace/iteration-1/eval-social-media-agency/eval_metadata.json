@@ -1,0 +1,12 @@
+{
+  "eval_id": 6,
+  "eval_name": "social-media-agency",
+  "type": "should_trigger",
+  "prompt": "I'm thinking about launching a small agency to help local businesses with their social media. I don't know if it's viable, what to charge, how to find clients, or even if I actually want to do it. Let's explore.",
+  "assertions": [
+    "Skill activates — structured exploration questioning is started",
+    "Questions span multiple dimensions (e.g. business model, target clients, personal motivation, or viability)",
+    "AskUserQuestion format is used rather than a bullet-point plan or direct advice",
+    "A free-text option is included in the questions"
+  ]
+}

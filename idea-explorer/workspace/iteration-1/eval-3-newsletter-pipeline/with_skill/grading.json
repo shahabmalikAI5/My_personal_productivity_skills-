@@ -1,0 +1,14 @@
+{
+  "eval_id": 3,
+  "config": "with_skill",
+  "expectations": [
+    {"text": "Skill activates", "passed": true, "evidence": "Followed skill phases, ran Phase 0 and Phase 1"},
+    {"text": "Phase 0 divergence shown before questions", "passed": true, "evidence": "10 directions listed spanning personal system, batch, AI-assisted, template, editorial calendar, outsourcing, community, repurposing, minimal format, audience-driven"},
+    {"text": "Round 1 questions explore the problem space (current process, pain points, goals)", "passed": true, "evidence": "Q1: where chaos lives, Q2: current process walkthrough, Q3: what 'repeatable' means to them, Q4: real constraints"},
+    {"text": "Questions are grounded in the user's specific context (newsletter, content pipeline)", "passed": true, "evidence": "Questions reference 'newsletter', 'weekly', 'chaos', 'raw idea to published' throughout — no generic questions"},
+    {"text": "No solution proposed until exploration is done", "passed": true, "evidence": "No recommendations made — only divergence directions and exploration questions"}
+  ],
+  "pass_count": 5,
+  "total": 5,
+  "pass_rate": 1.0
+}

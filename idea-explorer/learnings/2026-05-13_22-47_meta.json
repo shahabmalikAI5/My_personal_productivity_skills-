@@ -1,0 +1,15 @@
+{
+  "date": "2026-05-13",
+  "idea_title": "openclaw-log-to-action-mcp",
+  "phase0_direction_chosen": "Log-to-Action Framework",
+  "phase0_total_directions": 10,
+  "energy_high": ["5 tools/resources/prompts framework", "confirmation vs auto-run", "DSL vs regex"],
+  "energy_low": [],
+  "alignment_gaps": [],
+  "insight_text": "You do not want a tool that reads logs — you want a trustworthy autonomous employee that acts on your behalf when you are away, with safety gates audit trails and the ability to be controlled from your phone",
+  "insight_landed": "yes",
+  "improvement_suggestion": null,
+  "total_rounds": 8,
+  "went_extended": true,
+  "phases_completed": ["phase0", "phase1", "phase2", "phase3"]
+}

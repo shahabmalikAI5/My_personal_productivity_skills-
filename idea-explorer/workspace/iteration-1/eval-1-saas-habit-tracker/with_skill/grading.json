@@ -1,0 +1,16 @@
+{
+  "eval_id": 1,
+  "config": "with_skill",
+  "expectations": [
+    {"text": "Skill activates — not a generic response", "passed": true, "evidence": "Followed skill phases, ran Phase 0 divergence before anything else"},
+    {"text": "Phase 0 divergence round runs before any questions", "passed": true, "evidence": "10 directions listed before any questions asked"},
+    {"text": "At least 6 genuinely different directions listed (not variations of the same app)", "passed": true, "evidence": "10 directions spanning RPG, cohort pods, evidence portfolio, AI coach, micro-curriculum, B2B, ritual companion, public learning, spaced repetition, marketplace — all distinct axes"},
+    {"text": "User asked which direction feels most alive before Phase 1 starts", "passed": true, "evidence": "Exact phrase used: 'Which of these feels most alive to you?'"},
+    {"text": "AskUserQuestion is used for Phase 1 round 1", "passed": false, "evidence": "AskUserQuestion unavailable in test env — used plain numbered list instead. Questions were still well-formed and correctly limited to 4"},
+    {"text": "4 or fewer questions in the first AskUserQuestion call", "passed": true, "evidence": "Exactly 4 questions in Round 1"},
+    {"text": "Free-text option included in questions", "passed": true, "evidence": "Closing note: 'You can also ignore the direction assumption and type your specific answer'"}
+  ],
+  "pass_count": 6,
+  "total": 7,
+  "pass_rate": 0.857
+}

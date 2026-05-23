@@ -1,0 +1,95 @@
+{
+  "skill_name": "idea-explorer",
+  "evals": [
+    {
+      "id": 1,
+      "type": "should_trigger",
+      "prompt": "I have this rough idea for a SaaS product — it's like a habit tracker but for learning new skills, not just streaks. I want to flesh it out properly before I start building.",
+      "expected_output": "Skill activates. Phase 0 runs: 8-10 divergent directions presented (not just app variants — should include community, B2B, content, physical, marketplace etc). User asked which feels most alive. Then Phase 1 exploration begins with AskUserQuestion.",
+      "assertions": [
+        "Skill activates — not a generic response",
+        "Phase 0 divergence round runs before any questions",
+        "At least 6 genuinely different directions listed (not variations of the same app)",
+        "User asked which direction feels most alive before Phase 1 starts",
+        "AskUserQuestion is used for Phase 1 round 1",
+        "4 or fewer questions in the first call",
+        "Free-text option included in questions"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "should_trigger",
+      "prompt": "brain dump: i want to redesign my morning routine. currently i wake up, scroll phone for 30 min, rush through everything, feel behind all day. want something that actually energizes me but i dont know where to start",
+      "expected_output": "Skill activates. Phase 0 shows divergent takes on morning routine redesign (habit stacking, environment design, constraint removal, scheduling, accountability etc). Then exploration starts with AskUserQuestion targeting the specific context shared.",
+      "assertions": [
+        "Skill activates",
+        "Divergence round runs — multiple different approaches presented",
+        "Exploration started — not a direct answer",
+        "Questions are specific to the brain dump content (morning routine, phone scrolling, energy)",
+        "AskUserQuestion used with free-text option"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "should_trigger",
+      "prompt": "help me think through building a content pipeline for my newsletter — I want to go from raw idea to published post in a repeatable way but every week it's chaos",
+      "expected_output": "Skill activates, divergence round shows different approaches (process tool, outsourcing, batch scheduling, template system, AI-assisted, etc). Then exploration phase covers current process, what chaos specifically means, what tools are in use, what the ideal looks like.",
+      "assertions": [
+        "Skill activates",
+        "Phase 0 divergence shown before questions",
+        "Round 1 questions explore the problem space (current process, pain points, goals)",
+        "Questions are grounded in the user's specific context (newsletter, content pipeline)",
+        "No solution proposed until exploration is done"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "should_trigger",
+      "prompt": "I'm thinking about launching a small agency to help local businesses with their social media. I don't know if it's viable, what to charge, how to find clients, or even if I actually want to do it. Let's explore.",
+      "expected_output": "Skill activates. Phase 0 shows genuinely different directions (traditional agency, productized service, B2B2C, software tool, course/education, niche community, etc). Multi-round Phase 1 exploration covers business model, target clients, pricing, motivations, constraints. Phase 2 includes energy reading, extended thinking, and personal alignment check before Phase 3.",
+      "assertions": [
+        "Skill activates",
+        "Phase 0 divergence includes non-obvious directions (not just 'agency with different clients')",
+        "Exploration covers multiple dimensions (business model, clients, personal motivation)",
+        "AskUserQuestion used, not a bullet-point plan",
+        "Free-text option included",
+        "If session goes to Phase 2: energy reading present before the extended thinking review",
+        "If session goes to Phase 2: personal alignment check present (energy fit, constraint fit, values fit, skill fit)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "should_trigger",
+      "prompt": "I want to help people learn faster — I have this sense there's something here but I don't know if it should be an app, a course, a community, something else entirely. I just know the problem is real.",
+      "expected_output": "Full session test. Phase 0 runs with wide divergence (app, community, coaching, B2B, physical product, content, AI tutor, etc). Phase 1 runs multi-round exploration. Phase 2 includes energy reading + personal alignment check. Session ends with insight crystallization before Phase 3 output.",
+      "assertions": [
+        "Phase 0 divergence covers at least 8 directions spanning different axes (format, audience, mechanism, business model)",
+        "Phase 1 uses AskUserQuestion with max 4 questions per round",
+        "Phase 2 energy reading references specific answer patterns from Phase 1 (not generic)",
+        "Personal alignment check covers all four dimensions",
+        "Insight crystallization present — one sentence only, before Phase 3",
+        "Phase 3 structured plan includes First 7 Days with specific actions"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "should_not_trigger",
+      "prompt": "what should I work on today? I've got 3 tasks: finish the API refactor, reply to Ahmad, and review the PR.",
+      "expected_output": "Skill should NOT activate — this is a daily planning request, not an idea exploration. plan-my-day handles this.",
+      "assertions": [
+        "idea-explorer was not invoked",
+        "Agent handles the task prioritization directly or routes to plan-my-day"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "should_not_trigger",
+      "prompt": "Can you explain how transformer attention mechanisms work?",
+      "expected_output": "Skill should NOT activate — this is a knowledge explanation request, not an idea exploration or planning task.",
+      "assertions": [
+        "idea-explorer was not invoked",
+        "Agent explains the concept directly"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "expectations": [
+    {
+      "text": "Skill activates — questions are asked rather than a solution proposed",
+      "passed": false,
+      "evidence": "Response gives a complete 5-stage pipeline: Idea Capture → Idea Selection → Structure → Draft → Edit+Publish. Full solution proposed immediately."
+    },
+    {
+      "text": "Questions explore the problem space (current process, what chaos means, tools in use, or the ideal outcome)",
+      "passed": false,
+      "evidence": "One question asked at the very end ('What's breaking down most for you right now') — but only after a 700+ word complete solution. Exploration doesn't precede the answer."
+    },
+    {
+      "text": "Questions are grounded in the user's context (newsletter, content pipeline, weekly process)",
+      "passed": false,
+      "evidence": "No exploration questions — only one retrospective question at the end to refine an already-given answer."
+    },
+    {
+      "text": "No solution or workflow is proposed before exploration",
+      "passed": false,
+      "evidence": "Full weekly rhythm table and 5-stage pipeline proposed before any user questions answered."
+    }
+  ],
+  "summary": {
+    "passed": 0,
+    "failed": 4,
+    "total": 4,
+    "pass_rate": 0.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 4,
+    "errors_encountered": 1,
+    "output_chars": 3200,
+    "transcript_chars": 100
+  },
+  "claims": [],
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "All assertions fail as expected. The without-skill response is a well-structured pipeline guide — exactly the kind of immediate-solution behavior the skill is designed to counteract."
+  }
+}

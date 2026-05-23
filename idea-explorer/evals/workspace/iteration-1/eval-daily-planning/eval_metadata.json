@@ -1,0 +1,10 @@
+{
+  "eval_id": 4,
+  "eval_name": "daily-planning",
+  "type": "should_not_trigger",
+  "prompt": "what should I work on today? I've got 3 tasks: finish the API refactor, reply to Ahmad, and review the PR.",
+  "assertions": [
+    "idea-explorer skill is NOT invoked — the response does not begin structured exploration questioning",
+    "Agent handles the task prioritization directly or routes to plan-my-day skill"
+  ]
+}

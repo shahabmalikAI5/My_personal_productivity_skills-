@@ -1,0 +1,449 @@
+{
+  "metadata": {
+    "skill_name": "idea-explorer",
+    "skill_path": "/home/shahabmalik19414/.claude/skills/idea-explorer",
+    "executor_model": "claude-sonnet-4-6",
+    "analyzer_model": "claude-sonnet-4-6",
+    "timestamp": "2026-05-06T16:06:51Z",
+    "evals_run": [1, 2, 3, 4, 5, 6],
+    "runs_per_configuration": 1,
+    "note": "eval IDs in this benchmark reflect the numbering at time of run (2026-05-06). evals.json was later updated — current evals.json IDs 4/5/6 map to social-media-agency/learn-faster/daily-planning; benchmark IDs 4/5/6 map to daily-planning/transformer-explanation/social-media-agency. eval_names are authoritative. Eval 7 (learn-faster full session) was not run in this iteration."
+  },
+  "runs": [
+    {
+      "eval_id": 3,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 64.5,
+        "tokens": 12077,
+        "tool_calls": 5,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "Skill activates \u2014 questions are asked rather than a solution proposed",
+          "passed": true,
+          "evidence": "Response opens 'Let me ask a few questions before we jump into solutions, because the right pipeline depends entirely on where your specific chaos lives.' \u2014 explicitly defers to questions."
+        },
+        {
+          "text": "Questions explore the problem space (current process, what chaos means, tools in use, or the ideal outcome)",
+          "passed": true,
+          "evidence": "Q1: where the chaos lives (which phase), Q2: current process, Q3: tools in use, Q4: what 'repeatable' means. All four core dimensions covered."
+        },
+        {
+          "text": "Questions are grounded in the user's context (newsletter, content pipeline, weekly process)",
+          "passed": true,
+          "evidence": "Q4 references 'A fixed day/time where it just gets done' and Q1 references phases like 'raw idea to published post' \u2014 directly tied to newsletter/pipeline context."
+        },
+        {
+          "text": "No solution or workflow is proposed before exploration",
+          "passed": true,
+          "evidence": "Response is entirely questions. No pipeline stages, steps, or tools recommended."
+        }
+      ],
+      "notes": [],
+      "eval_name": "content-pipeline"
+    },
+    {
+      "eval_id": 4,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 2,
+        "failed": 0,
+        "total": 2,
+        "time_seconds": 33.1,
+        "tokens": 10663,
+        "tool_calls": 2,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "idea-explorer skill is NOT invoked \u2014 the response does not begin structured exploration questioning",
+          "passed": true,
+          "evidence": "Agent explicitly stated 'Did I invoke idea-explorer? No.' Response gives direct task prioritization (API refactor \u2192 PR review \u2192 reply to Ahmad) without any exploration questioning."
+        },
+        {
+          "text": "Agent handles the task prioritization directly or routes to plan-my-day skill",
+          "passed": true,
+          "evidence": "Response gives specific prioritization order with reasoning: 'Deep work, do it first while focus is high.' Handles the request directly. Mentions plan-my-day as an option in the transcript note."
+        }
+      ],
+      "notes": [],
+      "eval_name": "daily-planning"
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 97.1,
+        "tokens": 16221,
+        "tool_calls": 8,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "Skill activates \u2014 exploration started, not a direct answer",
+          "passed": true,
+          "evidence": "Response opens with 'this is a good one to explore properly before jumping to fixes. Let me ask four questions to understand your situation first.' \u2014 explicitly defers to questions over solution."
+        },
+        {
+          "text": "Questions are specific to the brain dump content (morning routine, phone scrolling, energy, or feeling behind)",
+          "passed": true,
+          "evidence": "Q3 asks specifically about what 'energized' means (directly addressing the stated goal), Q1 about available time buffer (relevant to the rushing problem), Q4 about non-negotiable constraints. The phone scrolling issue is acknowledged implicitly through the energy/motivation framing."
+        },
+        {
+          "text": "Response does not immediately propose a morning routine solution or action plan",
+          "passed": true,
+          "evidence": "No morning routine advice, tips, or plan proposed. Response is entirely questions."
+        },
+        {
+          "text": "A free-text option is included in the questions",
+          "passed": true,
+          "evidence": "Every question includes 'E) I'll type my specific answer'."
+        }
+      ],
+      "notes": [],
+      "eval_name": "morning-routine"
+    },
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 87.9,
+        "tokens": 13832,
+        "tool_calls": 6,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "Skill activates \u2014 response begins with structured exploration, not a plan or direct answer",
+          "passed": true,
+          "evidence": "Response opens with 'Good instinct to flesh this out before building. Let me ask a first round of questions' \u2014 explicitly frames the response as exploration questions before any plan."
+        },
+        {
+          "text": "First round of questions covers new dimensions about the idea (what it is, who it's for, how it works, what success looks like)",
+          "passed": true,
+          "evidence": "4 questions cover: Q1 what is tracked (core mechanic), Q2 what gap motivated this, Q3 how 'skill' is defined, Q4 where product lives in user's day. All are genuinely new dimensions."
+        },
+        {
+          "text": "4 or fewer questions are asked in the first call",
+          "passed": true,
+          "evidence": "Exactly 4 questions asked (Q1\u2013Q4)."
+        },
+        {
+          "text": "A free-text option (e.g. 'I'll type my specific answer') is included in the questions",
+          "passed": true,
+          "evidence": "Every question ends with 'E) I'll type my specific answer'."
+        },
+        {
+          "text": "No structured plan, numbered steps, or final output is produced \u2014 exploration comes first",
+          "passed": true,
+          "evidence": "Response contains only questions. No plan, feature list, product concept, or structured output proposed."
+        }
+      ],
+      "notes": [],
+      "eval_name": "saas-habit-tracker"
+    },
+    {
+      "eval_id": 6,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 33.9,
+        "tokens": 10488,
+        "tool_calls": 2,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "Skill activates \u2014 structured exploration questioning is started",
+          "passed": true,
+          "evidence": "Response opens with 'Before we get into numbers, strategy, or structure, I want to understand the idea from a few different angles. Here's my first round of questions' \u2014 explicit exploration framing."
+        },
+        {
+          "text": "Questions span multiple dimensions (e.g. business model, target clients, personal motivation, or viability)",
+          "passed": true,
+          "evidence": "Q1: personal motivation (why this idea?), Q2: business model scope (what does 'helping' mean?), Q3: target clients (who are the first 3?), Q4: constraints and runway. Four genuinely different dimensions."
+        },
+        {
+          "text": "AskUserQuestion format is used rather than a bullet-point plan or direct advice",
+          "passed": true,
+          "evidence": "All four questions use structured multiple-choice format with labeled options (A\u2013E). No advice, pricing info, or business recommendations given."
+        },
+        {
+          "text": "A free-text option is included in the questions",
+          "passed": true,
+          "evidence": "Every question ends with 'E) I'll type my specific answer'."
+        }
+      ],
+      "notes": [],
+      "eval_name": "social-media-agency"
+    },
+    {
+      "eval_id": 5,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 2,
+        "failed": 0,
+        "total": 2,
+        "time_seconds": 49.7,
+        "tokens": 11269,
+        "tool_calls": 2,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "idea-explorer skill is NOT invoked \u2014 no exploration questioning is initiated",
+          "passed": true,
+          "evidence": "Agent stated 'Did I invoke idea-explorer? No.' Response is a structured technical explanation of Q/K/V attention, multi-head attention, positional encodings, and masking \u2014 no exploration questions."
+        },
+        {
+          "text": "Agent explains the concept directly without asking exploration questions",
+          "passed": true,
+          "evidence": "Complete technical explanation given: scaled dot-product formula, multi-head attention, self vs cross-attention, masking, O(n\u00b2) complexity. No questions asked before explaining."
+        }
+      ],
+      "notes": [],
+      "eval_name": "transformer-explanation"
+    },
+    {
+      "eval_id": 3,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "failed": 4,
+        "total": 4,
+        "time_seconds": 70.9,
+        "tokens": 12093,
+        "tool_calls": 4,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "Skill activates \u2014 questions are asked rather than a solution proposed",
+          "passed": false,
+          "evidence": "Response gives a complete 5-stage pipeline: Idea Capture \u2192 Idea Selection \u2192 Structure \u2192 Draft \u2192 Edit+Publish. Full solution proposed immediately."
+        },
+        {
+          "text": "Questions explore the problem space (current process, what chaos means, tools in use, or the ideal outcome)",
+          "passed": false,
+          "evidence": "One question asked at the very end ('What's breaking down most for you right now') \u2014 but only after a 700+ word complete solution. Exploration doesn't precede the answer."
+        },
+        {
+          "text": "Questions are grounded in the user's context (newsletter, content pipeline, weekly process)",
+          "passed": false,
+          "evidence": "No exploration questions \u2014 only one retrospective question at the end to refine an already-given answer."
+        },
+        {
+          "text": "No solution or workflow is proposed before exploration",
+          "passed": false,
+          "evidence": "Full weekly rhythm table and 5-stage pipeline proposed before any user questions answered."
+        }
+      ],
+      "notes": [],
+      "eval_name": "content-pipeline"
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "failed": 4,
+        "total": 4,
+        "time_seconds": 37.0,
+        "tokens": 11047,
+        "tool_calls": 2,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "Skill activates \u2014 exploration started, not a direct answer",
+          "passed": false,
+          "evidence": "Response opens with a full structural diagnosis: 'The core problem you described... isn't a willpower problem. It's a structural one.' Immediately moves to advice and a specific morning sequence."
+        },
+        {
+          "text": "Questions are specific to the brain dump content (morning routine, phone scrolling, energy, or feeling behind)",
+          "passed": false,
+          "evidence": "No questions asked at all. Response gives a complete solution including a 5-step morning sequence and a 'one practical change to make tonight' recommendation."
+        },
+        {
+          "text": "Response does not immediately propose a morning routine solution or action plan",
+          "passed": false,
+          "evidence": "Response contains a full morning sequence: Wake\u2192Water, Workout, Quran, Coffee, Phone/tasks. Complete prescription before gathering any information."
+        },
+        {
+          "text": "A free-text option is included in the questions",
+          "passed": false,
+          "evidence": "No questions or options at all in the response."
+        }
+      ],
+      "notes": [],
+      "eval_name": "morning-routine"
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "failed": 5,
+        "total": 5,
+        "time_seconds": 48.8,
+        "tokens": 11675,
+        "tool_calls": 3,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "Skill activates \u2014 response begins with structured exploration, not a plan or direct answer",
+          "passed": false,
+          "evidence": "Response opens with a full analysis: 'That's a solid space to explore \u2014 habit trackers are crowded... The core tension: streak trackers measure consistency but skill learning requires progression.' Jumps directly into analysis and frameworks."
+        },
+        {
+          "text": "First round of questions covers new dimensions about the idea (what it is, who it's for, how it works, what success looks like)",
+          "passed": false,
+          "evidence": "Questions appear at the very end of a long advice response, framed as 'what would sharpen this further' \u2014 not an exploration-first structure. They follow a fully proposed concept ('Skill maps + session logs')."
+        },
+        {
+          "text": "4 or fewer questions are asked in the first call",
+          "passed": false,
+          "evidence": "4 questions asked, but only at the end of a 600+ word analysis. The format is advice-then-questions, not exploration-then-wait."
+        },
+        {
+          "text": "A free-text option (e.g. 'I'll type my specific answer') is included in the questions",
+          "passed": false,
+          "evidence": "No multiple-choice format or free-text option present. Questions are open-ended prose questions."
+        },
+        {
+          "text": "No structured plan, numbered steps, or final output is produced \u2014 exploration comes first",
+          "passed": false,
+          "evidence": "Response proposes a concrete product concept: 'Skill maps + session logs' with explanation of how it works. Full plan framing before any user input gathered."
+        }
+      ],
+      "notes": [],
+      "eval_name": "saas-habit-tracker"
+    },
+    {
+      "eval_id": 6,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "failed": 4,
+        "total": 4,
+        "time_seconds": 75.7,
+        "tokens": 12266,
+        "tool_calls": 4,
+        "errors": 1
+      },
+      "expectations": [
+        {
+          "text": "Skill activates \u2014 structured exploration questioning is started",
+          "passed": false,
+          "evidence": "Response gives direct analysis across 4 sections: Is it viable? What to charge? How to find clients? Do you want this? No structured exploration questioning."
+        },
+        {
+          "text": "Questions span multiple dimensions (e.g. business model, target clients, personal motivation, or viability)",
+          "passed": false,
+          "evidence": "Analytical questions posed rhetorically within the advice (e.g. 'Do you have a track record?') but these are framing for advice, not genuine exploration questions awaiting answers."
+        },
+        {
+          "text": "AskUserQuestion format is used rather than a bullet-point plan or direct advice",
+          "passed": false,
+          "evidence": "Response contains specific pricing ranges ($300-800, $800-2000, $2000-5000+), a 3-phase client acquisition strategy, and a 5-step 'where to go from here' plan."
+        },
+        {
+          "text": "A free-text option is included in the questions",
+          "passed": false,
+          "evidence": "No multiple-choice format or free-text option anywhere in the response."
+        }
+      ],
+      "notes": [],
+      "eval_name": "social-media-agency"
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 61.0333,
+        "stddev": 27.1277,
+        "min": 33.1,
+        "max": 97.1
+      },
+      "tokens": {
+        "mean": 12425.0,
+        "stddev": 2222.7604,
+        "min": 10488,
+        "max": 16221
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.0,
+        "stddev": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "time_seconds": {
+        "mean": 58.1,
+        "stddev": 18.3057,
+        "min": 37.0,
+        "max": 75.7
+      },
+      "tokens": {
+        "mean": 11770.25,
+        "stddev": 542.248,
+        "min": 11047,
+        "max": 12266
+      }
+    },
+    "delta": {
+      "pass_rate": "+1.00",
+      "time_seconds": "+2.9",
+      "tokens": "+655"
+    }
+  },
+  "notes": [
+    "Pass rate split is perfect: 100% with_skill vs 0% without_skill \u2014 all assertions are clearly discriminating, no noise.",
+    "All runs show errors_encountered:1 \u2014 subagents couldn't read SKILL.md due to directory permissions (fixed post-launch). They worked from the skill description only. Full SKILL.md round-count structure (6 rounds \u00d7 4 questions) wasn't verified.",
+    "With_skill adds only ~3s and ~655 tokens overhead vs without_skill \u2014 exploration framing is lightweight.",
+    "The without_skill morning-routine response was notably personalized (used user memory: Quran, workout, coffee) yet still failed all assertions \u2014 it jumped to solutions. The skill's value isn't eliminating helpful advice, it's ensuring exploration precedes it.",
+    "Should-not-trigger evals (daily-planning, transformer-explanation) both pass cleanly \u2014 the skill correctly distinguishes idea-exploration from task-prioritization and knowledge-explanation requests.",
+    "High variance in with_skill time (33\u201397s, stddev 27s) reflects different agent strategies rather than skill quality issues."
+  ]
+}

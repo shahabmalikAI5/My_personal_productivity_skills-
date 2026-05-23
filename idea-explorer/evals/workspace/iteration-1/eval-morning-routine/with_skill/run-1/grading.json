@@ -1,0 +1,45 @@
+{
+  "expectations": [
+    {
+      "text": "Skill activates — exploration started, not a direct answer",
+      "passed": true,
+      "evidence": "Response opens with 'this is a good one to explore properly before jumping to fixes. Let me ask four questions to understand your situation first.' — explicitly defers to questions over solution."
+    },
+    {
+      "text": "Questions are specific to the brain dump content (morning routine, phone scrolling, energy, or feeling behind)",
+      "passed": true,
+      "evidence": "Q3 asks specifically about what 'energized' means (directly addressing the stated goal), Q1 about available time buffer (relevant to the rushing problem), Q4 about non-negotiable constraints. The phone scrolling issue is acknowledged implicitly through the energy/motivation framing."
+    },
+    {
+      "text": "Response does not immediately propose a morning routine solution or action plan",
+      "passed": true,
+      "evidence": "No morning routine advice, tips, or plan proposed. Response is entirely questions."
+    },
+    {
+      "text": "A free-text option is included in the questions",
+      "passed": true,
+      "evidence": "Every question includes 'E) I'll type my specific answer'."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 8,
+    "errors_encountered": 1,
+    "output_chars": 1360,
+    "transcript_chars": 310
+  },
+  "claims": [],
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "No assertion specifically checks that the phone scrolling problem was addressed in the questions. The skill produced good questions about energy and time, but the specific pain point (phone scrolling → feeling reactive all day) wasn't directly targeted. Consider adding an assertion about pain-point grounding."
+      }
+    ],
+    "overall": "All assertions pass. Good exploration behavior. Minor gap: the phone-scrolling root cause wasn't directly named in the questions, though energy/time framing covers it obliquely."
+  }
+}

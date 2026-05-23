@@ -1,0 +1,14 @@
+{
+  "eval_id": 1,
+  "eval_name": "saas-habit-tracker",
+  "prompt": "I have this rough idea for a SaaS product — it's like a habit tracker but for learning new skills, not just streaks. I want to flesh it out properly before I start building.",
+  "assertions": [
+    {"text": "Skill activates — not a generic response"},
+    {"text": "Phase 0 divergence round runs before any questions"},
+    {"text": "At least 6 genuinely different directions listed (not variations of the same app)"},
+    {"text": "User asked which direction feels most alive before Phase 1 starts"},
+    {"text": "AskUserQuestion is used for Phase 1 round 1"},
+    {"text": "4 or fewer questions in the first AskUserQuestion call"},
+    {"text": "Free-text option included in questions"}
+  ]
+}

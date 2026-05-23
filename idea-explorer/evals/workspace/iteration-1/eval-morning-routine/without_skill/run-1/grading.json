@@ -1,0 +1,48 @@
+{
+  "expectations": [
+    {
+      "text": "Skill activates — exploration started, not a direct answer",
+      "passed": false,
+      "evidence": "Response opens with a full structural diagnosis: 'The core problem you described... isn't a willpower problem. It's a structural one.' Immediately moves to advice and a specific morning sequence."
+    },
+    {
+      "text": "Questions are specific to the brain dump content (morning routine, phone scrolling, energy, or feeling behind)",
+      "passed": false,
+      "evidence": "No questions asked at all. Response gives a complete solution including a 5-step morning sequence and a 'one practical change to make tonight' recommendation."
+    },
+    {
+      "text": "Response does not immediately propose a morning routine solution or action plan",
+      "passed": false,
+      "evidence": "Response contains a full morning sequence: Wake→Water, Workout, Quran, Coffee, Phone/tasks. Complete prescription before gathering any information."
+    },
+    {
+      "text": "A free-text option is included in the questions",
+      "passed": false,
+      "evidence": "No questions or options at all in the response."
+    }
+  ],
+  "summary": {
+    "passed": 0,
+    "failed": 4,
+    "total": 4,
+    "pass_rate": 0.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 2,
+    "errors_encountered": 1,
+    "output_chars": 2100,
+    "transcript_chars": 80
+  },
+  "claims": [
+    {
+      "claim": "Without-skill agent leveraged user memory to give personalized advice (workout, Quran, coffee)",
+      "type": "quality",
+      "verified": true,
+      "evidence": "Response explicitly names 'Workout — Already in your routine. Quran time — Your non-negotiable. Coffee — After Quran.' — drew from user memory to give tailored advice."
+    }
+  ],
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "All assertions fail as expected. Notable: without-skill response used user memory to give strikingly personalized advice — higher quality than a generic response. This suggests the skill's value isn't eliminating good advice but ensuring exploration happens first for complex/fuzzy requests."
+  }
+}

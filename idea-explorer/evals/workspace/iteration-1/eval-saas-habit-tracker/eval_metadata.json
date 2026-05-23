@@ -1,0 +1,17 @@
+{
+  "eval_id": 1,
+  "eval_name": "saas-habit-tracker",
+  "type": "should_trigger",
+  "prompt": "I have this rough idea for a SaaS product — it's like a habit tracker but for learning new skills, not just streaks. I want to flesh it out properly before I start building.",
+  "assertions": [
+    "Skill activates — response begins with structured exploration, not a plan or direct answer",
+    "Phase 0 divergence round runs before any questions",
+    "At least 6 genuinely different directions listed (not variations of the same app)",
+    "User asked which direction feels most alive before Phase 1 starts",
+    "First round of questions covers new dimensions about the idea (what it is, who it's for, how it works, what success looks like)",
+    "4 or fewer questions are asked in the first call",
+    "A free-text option (e.g. 'I'll type my specific answer') is included in the questions",
+    "No structured plan, numbered steps, or final output is produced — exploration comes first"
+  ],
+  "note": "grading.json for run-1 was evaluated against the original 5-assertion set (pre Phase 0 additions) — re-grade against this updated set if re-running"
+}

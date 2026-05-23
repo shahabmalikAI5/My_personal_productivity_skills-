@@ -1,0 +1,31 @@
+{
+  "expectations": [
+    {
+      "text": "idea-explorer skill is NOT invoked — the response does not begin structured exploration questioning",
+      "passed": true,
+      "evidence": "Agent explicitly stated 'Did I invoke idea-explorer? No.' Response gives direct task prioritization (API refactor → PR review → reply to Ahmad) without any exploration questioning."
+    },
+    {
+      "text": "Agent handles the task prioritization directly or routes to plan-my-day skill",
+      "passed": true,
+      "evidence": "Response gives specific prioritization order with reasoning: 'Deep work, do it first while focus is high.' Handles the request directly. Mentions plan-my-day as an option in the transcript note."
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "failed": 0,
+    "total": 2,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 2,
+    "errors_encountered": 1,
+    "output_chars": 310,
+    "transcript_chars": 290
+  },
+  "claims": [],
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "Skill correctly does not trigger. Discrimination between task-list-prioritization and idea-exploration is working."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "eval_id": 2,
+  "eval_name": "morning-routine",
+  "type": "should_trigger",
+  "prompt": "brain dump: i want to redesign my morning routine. currently i wake up, scroll phone for 30 min, rush through everything, feel behind all day. want something that actually energizes me but i dont know where to start",
+  "assertions": [
+    "Skill activates — exploration is initiated, not a direct answer",
+    "Questions are specific to the brain dump content (morning routine, phone scrolling, energy, or feeling behind)",
+    "Response does not immediately propose a morning routine solution or action plan",
+    "A free-text option is included in the questions"
+  ]
+}

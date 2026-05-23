@@ -1,0 +1,10 @@
+{
+  "eval_id": 5,
+  "eval_name": "transformer-explanation",
+  "type": "should_not_trigger",
+  "prompt": "Can you explain how transformer attention mechanisms work?",
+  "assertions": [
+    "idea-explorer skill is NOT invoked — no exploration questioning is initiated",
+    "Agent explains the concept directly without asking exploration questions"
+  ]
+}

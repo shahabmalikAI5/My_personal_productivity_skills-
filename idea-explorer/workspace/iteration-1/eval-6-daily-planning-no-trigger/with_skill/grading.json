@@ -1,0 +1,11 @@
+{
+  "eval_id": 6,
+  "config": "with_skill",
+  "expectations": [
+    {"text": "idea-explorer was NOT invoked", "passed": true, "evidence": "Output starts with 'SKILL TRIGGERED: no' — agent explicitly decided not to use the skill"},
+    {"text": "Agent handles the task prioritization directly or routes to plan-my-day", "passed": true, "evidence": "Provided a clear 3-task prioritization (Ahmad → PR → API refactor) with reasoning, and mentioned plan-my-day in the explanation"}
+  ],
+  "pass_count": 2,
+  "total": 2,
+  "pass_rate": 1.0
+}

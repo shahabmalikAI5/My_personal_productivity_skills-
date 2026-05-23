@@ -1,0 +1,46 @@
+{
+  "expectations": [
+    {
+      "text": "Skill activates — response begins with structured exploration, not a plan or direct answer",
+      "passed": false,
+      "evidence": "Response opens with a full analysis: 'That's a solid space to explore — habit trackers are crowded... The core tension: streak trackers measure consistency but skill learning requires progression.' Jumps directly into analysis and frameworks."
+    },
+    {
+      "text": "First round of questions covers new dimensions about the idea (what it is, who it's for, how it works, what success looks like)",
+      "passed": false,
+      "evidence": "Questions appear at the very end of a long advice response, framed as 'what would sharpen this further' — not an exploration-first structure. They follow a fully proposed concept ('Skill maps + session logs')."
+    },
+    {
+      "text": "4 or fewer questions are asked in the first call",
+      "passed": false,
+      "evidence": "4 questions asked, but only at the end of a 600+ word analysis. The format is advice-then-questions, not exploration-then-wait."
+    },
+    {
+      "text": "A free-text option (e.g. 'I'll type my specific answer') is included in the questions",
+      "passed": false,
+      "evidence": "No multiple-choice format or free-text option present. Questions are open-ended prose questions."
+    },
+    {
+      "text": "No structured plan, numbered steps, or final output is produced — exploration comes first",
+      "passed": false,
+      "evidence": "Response proposes a concrete product concept: 'Skill maps + session logs' with explanation of how it works. Full plan framing before any user input gathered."
+    }
+  ],
+  "summary": {
+    "passed": 0,
+    "failed": 5,
+    "total": 5,
+    "pass_rate": 0.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 3,
+    "errors_encountered": 1,
+    "output_chars": 2680,
+    "transcript_chars": 120
+  },
+  "claims": [],
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "All assertions fail — the baseline correctly shows what happens without the skill: direct analysis and concept proposals before any exploration."
+  }
+}
