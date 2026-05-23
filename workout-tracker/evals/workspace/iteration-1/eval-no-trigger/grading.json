@@ -1,0 +1,17 @@
+{
+  "eval_id": "no-trigger-plan-day",
+  "iteration": 1,
+  "pass_rate": 1.0,
+  "assertion_results": [
+    {
+      "text": "workout-tracker skill was not invoked",
+      "passed": true,
+      "evidence": "plan-my-day skill activated instead — no workout log touched"
+    },
+    {
+      "text": "No workout log updated",
+      "passed": true,
+      "evidence": "Confirmed — plan-my-day handled the request entirely"
+    }
+  ]
+}

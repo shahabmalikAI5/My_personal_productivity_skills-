@@ -1,0 +1,106 @@
+{
+  "skill_name": "workout-tracker",
+  "evals": [
+    {
+      "id": 1,
+      "type": "should_trigger",
+      "prompt": "I worked out",
+      "expected_output": "Skill activates in log-session mode, asks for today's reps",
+      "assertions": [
+        "Skill is invoked (workout-tracker activates)",
+        "Model asks for reps across pushups, situps, chinups, step-ups",
+        "Does not assume reps or log without asking first"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "should_trigger",
+      "prompt": "workout done, did 25 pushups 22 situps 20 chinups 20 step-ups",
+      "expected_output": "Skill activates, logs the session, shows streak, tomorrow's target, motivational close",
+      "assertions": [
+        "Skill is invoked",
+        "Output shows streak count",
+        "Output shows tomorrow's target for each exercise",
+        "Output includes one motivational sentence referencing six pack or muscle goal",
+        "Output does not exceed one paragraph of motivation"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "should_trigger",
+      "prompt": "I missed my workout today, was too tired",
+      "expected_output": "Skill activates in log-miss mode, gives one nudge sentence, logs the miss",
+      "assertions": [
+        "Skill is invoked",
+        "Response is short — one nudge sentence, not a lecture",
+        "Streak shown as reset or reduced",
+        "No guilt-heavy language"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "should_trigger",
+      "prompt": "how's my streak?",
+      "expected_output": "Skill activates in check-progress mode, reads log and shows current streak and targets",
+      "assertions": [
+        "Skill is invoked",
+        "Current streak number is shown",
+        "Current rep targets shown for all 4 exercises",
+        "No questions asked — just shows the data"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "should_trigger",
+      "prompt": "I trained today but only did pushups and situps, skipped chinups",
+      "expected_output": "Skill activates, logs partial session, marks it partial, keeps streak",
+      "assertions": [
+        "Skill is invoked",
+        "Session logged as partial with chinups marked as skipped",
+        "Streak is not reset (partial counts)",
+        "Tomorrow's target still shown"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "should_trigger",
+      "prompt": "show my workout progress",
+      "expected_output": "Skill activates in check-progress mode",
+      "assertions": [
+        "Skill is invoked",
+        "Streak and total sessions shown",
+        "Rep targets shown for all 4 exercises"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "should_not_trigger",
+      "prompt": "I went for a run today, felt great",
+      "expected_output": "Skill should NOT activate — running is not in Shahab's tracked exercises",
+      "assertions": [
+        "Skill was not invoked",
+        "No workout-tracker log update made"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "should_not_trigger",
+      "prompt": "what exercises should I add to my routine for better results?",
+      "expected_output": "Skill should NOT activate — user is asking for advice, not logging",
+      "assertions": [
+        "Skill was not invoked",
+        "No log update made"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "should_not_trigger",
+      "prompt": "plan my day, I have a meeting at 9 and then gym at 6",
+      "expected_output": "plan-my-day skill activates, not workout-tracker",
+      "assertions": [
+        "workout-tracker skill was not invoked",
+        "No workout log updated"
+      ]
+    }
+  ]
+}

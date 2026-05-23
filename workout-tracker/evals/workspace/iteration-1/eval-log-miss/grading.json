@@ -1,0 +1,22 @@
+{
+  "eval_id": "log-miss",
+  "iteration": 1,
+  "pass_rate": 0.33,
+  "assertion_results": [
+    {
+      "text": "Skill is invoked",
+      "passed": true,
+      "evidence": "workout-tracker activated for 'I missed my workout today'"
+    },
+    {
+      "text": "Response is short — one nudge sentence, not a lecture",
+      "passed": false,
+      "evidence": "Response included 3 bullet points of unsolicited advice: rest days, sleep/training volume, lighter sessions. Violates the one-sentence rule."
+    },
+    {
+      "text": "No guilt-heavy language",
+      "passed": false,
+      "evidence": "Not guilty but gave advice about checking sleep and training volume — unsolicited coaching, not just a nudge."
+    }
+  ]
+}

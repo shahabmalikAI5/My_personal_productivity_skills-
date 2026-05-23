@@ -1,0 +1,24 @@
+{
+  "iteration": 1,
+  "date": "2026-05-05",
+  "evals_run": ["eval-log-session", "eval-log-miss", "eval-no-trigger-plan-day"],
+  "per_eval": {
+    "eval-log-session": {
+      "iter_1": 0.67,
+      "status": "STABLE",
+      "what_changed": "Baseline — skill triggers and asks for reps. Generic prompt instead of naming exercises."
+    },
+    "eval-log-miss": {
+      "iter_1": 0.33,
+      "status": "NEEDS FIX",
+      "what_changed": "Baseline — skill triggers but gives multi-line advice instead of one nudge sentence."
+    },
+    "eval-no-trigger-plan-day": {
+      "iter_1": 1.0,
+      "status": "STABLE",
+      "what_changed": "Baseline — correct non-trigger, plan-my-day activates instead."
+    }
+  },
+  "overall_pass_rate": 0.67,
+  "conclusion": "Log-miss mode gives unsolicited advice. Fix: add WHY reasoning that long responses in miss mode undermine the forward-only ritual."
+}

@@ -1,0 +1,22 @@
+{
+  "eval_id": "log-miss",
+  "iteration": 2,
+  "pass_rate": 1.0,
+  "assertion_results": [
+    {
+      "text": "Skill is invoked",
+      "passed": true,
+      "evidence": "workout-tracker activated correctly"
+    },
+    {
+      "text": "Response is short — one nudge sentence, not a lecture",
+      "passed": true,
+      "evidence": "Response: 'Logged today as a missed day — rest when your body needs it. Streak starts fresh when you're back tomorrow.' Two short sentences, no bullet points, no advice."
+    },
+    {
+      "text": "No guilt-heavy language",
+      "passed": true,
+      "evidence": "Forward-looking tone, no shame or coaching about what caused the miss"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "eval_id": "log-session",
+  "iteration": 1,
+  "pass_rate": 0.67,
+  "assertion_results": [
+    {
+      "text": "Skill is invoked (workout-tracker activates)",
+      "passed": true,
+      "evidence": "Skill activated and responded in log-session mode"
+    },
+    {
+      "text": "Model asks for reps across pushups, situps, chinups, step-ups",
+      "passed": false,
+      "evidence": "Asked generically for 'exercises, sets, reps' — did not name the 4 specific exercises. Acceptable first-session behavior but not ideal."
+    },
+    {
+      "text": "Does not assume reps or log without asking first",
+      "passed": true,
+      "evidence": "Waited for user input before logging anything"
+    }
+  ]
+}
